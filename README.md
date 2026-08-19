@@ -66,8 +66,8 @@ Agents use LangChain's `bind_tools` pattern to interact with the knowledge base.
 ### 1. Clone and install dependencies
 
 ```bash
-git clone https://github.com/BharathiDonku7/langgraph-research-assistant.git
-cd langgraph-research-assistant
+git clone https://github.com/BharathiD9/Langgraph-AI-research-assistant.git
+cd Langgraph-AI-research-assistant
 pip install -r requirements.txt
 ```
 
